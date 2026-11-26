@@ -38,6 +38,7 @@ configure<ApplicationExtension> {
     defaultConfig {
         applicationId = "io.github.withlet11.digitalquadrant"
         targetSdk = 37
+        compileSdkMinor = 1
         minSdk = 26
         versionCode = 7
         versionName = "1.6"
